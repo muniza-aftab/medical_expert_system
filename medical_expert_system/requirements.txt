@@ -1,0 +1,3 @@
+streamlit>=1.32.0
+pandas>=2.0.0
+pyswip>=0.2.10  # optional – only needed for SWI-Prolog integration
